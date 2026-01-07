@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Wide Markdown",
+  "version": "1.0.0",
+  "description": "Display GitHub markdown pages in wide format without horizontal scrolling",
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*/*/blob/*.md"],
+      "css": ["content.css"],
+      "run_at": "document_start"
+    }
+  ]
+}
+
