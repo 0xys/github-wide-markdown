@@ -45,14 +45,4 @@ td, th {
   word-wrap: break-word;
   overflow-wrap: break-word;
   white-space: normal;
-  /* padding: 8px; */
 }
-
-/* Make all container elements fit screen width */
-/* .container,
-.container-lg,
-.container-xl,
-.container-xxl {
-  max-width: 100% !important;
-  width: 100% !important;
-} */
